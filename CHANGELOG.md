@@ -4,7 +4,17 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-12-09)
+## Unreleased (2026-12-10)
+
+<section class="bug-fixes">
+
+### Bug Fixes
+
+-   [`2fe9c83`](https://github.com/stdlib-js/stdlib/commit/2fe9c83c3056623c4cc488478c16a6419d7e6f53) - guard global `atob` reference in `string/base/atob` [(#17273)](https://github.com/stdlib-js/stdlib/pull/17273)
+
+</section>
+
+<!-- /.bug-fixes -->
 
 <section class="commits">
 
@@ -12,6 +22,7 @@
 
 <details>
 
+-   [`2fe9c83`](https://github.com/stdlib-js/stdlib/commit/2fe9c83c3056623c4cc488478c16a6419d7e6f53) - **fix:** guard global `atob` reference in `string/base/atob` [(#17273)](https://github.com/stdlib-js/stdlib/pull/17273) _(by Philipp Burckhardt)_
 -   [`aa8d436`](https://github.com/stdlib-js/stdlib/commit/aa8d436e7f5bcab413e101bc9954e9e15d162d5d) - **bench:** refactor to use string interpolation in `@stdlib/string` [(#11456)](https:-/github.com/stdlib-js/stdlib/pull/11456) _(by Uday Kakade, Karan Anand)_
 
 </details>
@@ -24,9 +35,10 @@
 
 ### Contributors
 
-A total of 2 people contributed to this release. Thank you to the following contributors:
+A total of 3 people contributed to this release. Thank you to the following contributors:
 
 -   Karan Anand
+-   Philipp Burckhardt
 -   Uday Kakade
 
 </section>

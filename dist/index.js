@@ -1,11 +1,11 @@
-"use strict";var e=function(r,t){return function(){try{return t||r((t={exports:{}}).exports,t),t.exports}catch(f){throw (t=0, f)}};};var s=e(function(h,i){
-i.exports=atob
-});var o=e(function(y,a){
-var p=s();function v(r){try{return p(r)}catch(t){return null}}a.exports=v
+"use strict";var e=function(r,t){return function(){try{return t||r((t={exports:{}}).exports,t),t.exports}catch(f){throw (t=0, f)}};};var a=e(function(h,i){
+var p=typeof atob=="function"?atob:null;i.exports=p
+});var s=e(function(m,o){
+var v=a();function q(r){try{return v(r)}catch(t){return null}}o.exports=q
 });var l=e(function(C,n){
-var q=/[^\u0000-\u007F]/;n.exports=q
+var x=/[^\u0000-\u007F]/;n.exports=x
 });var c=e(function(E,b){
-var x=require('@stdlib/buffer-from-string/dist'),A=l();function I(r){return A.test(r)?null:x(r,"base64").toString("utf8")}b.exports=I
-});var N=require('@stdlib/assert-has-atob-support/dist'),S=o(),_=c(),u;N()?u=S:u=_;module.exports=u;
+var A=require('@stdlib/buffer-from-string/dist'),I=l();function N(r){return I.test(r)?null:A(r,"base64").toString("utf8")}b.exports=N
+});var S=require('@stdlib/assert-has-atob-support/dist'),_=s(),g=c(),u;S()?u=_:u=g;module.exports=u;
 /** @license Apache-2.0 */
 //# sourceMappingURL=index.js.map
